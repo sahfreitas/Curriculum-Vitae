@@ -9,15 +9,15 @@ Nessa atividade,vamos evoluir o projeto para que a home-page funcione bem tanto 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Sara da Cruz Freitas
+- Matricula: 907539
 - Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Breve descrição sobre seu projeto: Currículo
 
 ## Print da versão responsiva com CSS puro
 
-<<  COLOQUE A IMAGEM AQUI >>
+![Print](img/print.png)
 
 ## Print da versão responsiva com Bootstrap
 
-<<  COLOQUE A IMAGEM AQUI >>
+![Print](img/print-responsivo.png)
