@@ -16,8 +16,8 @@ Nessa atividade,vamos evoluir o projeto para que a home-page funcione bem tanto 
 
 ## Print da versão responsiva com CSS puro
 
-![Print](img/print.png)
+![Print](print.png)
 
 ## Print da versão responsiva com Bootstrap
 
-![Print](img/print-responsivo.png)
+![Print](print-responsivo.png)
